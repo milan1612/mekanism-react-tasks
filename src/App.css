@@ -1,0 +1,43 @@
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.accordian-title{
+    margin-bottom: 5px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(221, 221, 221);
+    border-image: initial;
+    border-radius: 4px;
+    transition: max-height 0.3s ease-out;
+}
+
+.accordian-inner-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.active-accoedion-task{
+  background-color: rgb(240, 240, 240);
+  border-radius: 8px;
+}
+
+.accordian-inner-container:hover{
+  background-color: rgb(240, 240, 240);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
